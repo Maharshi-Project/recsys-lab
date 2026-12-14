@@ -1,0 +1,12 @@
+# Dataset (download it with the commands in README.md)
+data/
+
+# Virtual environment
+.venv/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
